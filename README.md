@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kargo 👋</h1>
+<h1 align="center">Hi, I'm Kargo </h1>
 
 <p align="center">
   Indie game dev in the making · 3D artist · Python learner
@@ -11,12 +11,12 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-## 🚀 About me
+##  About me
 
-- 🎮 Making indie games (2D & 3D) in **Godot 4**
-- 🧊 Modeling in **Blender**, including voxel art
-- 🐍 Learning **Python** from the basics
-- 🌱 This is my first GitHub project
+-  Making indie games (2D & 3D) in **Godot 4**
+-  Modeling in **Blender**, including voxel art
+-  Learning **Python** from the basics
+-  This is my first GitHub project
 
 ## 🛠 Tech stack
 
@@ -27,13 +27,13 @@
 | Scripting | Python           |
 | Tools     | Git, GitHub      |
 
-## 📌 Currently working on
+##  Currently working on
 
 - Learning Python fundamentals
 - First Godot 4 prototypes
 - Building more voxel models in Blender
 
-## 📫 Contact
+##  Contact
 
 - GitHub: [@Kargo](https://github.com/Kargo)
 
