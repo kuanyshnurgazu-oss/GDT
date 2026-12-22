@@ -18,7 +18,7 @@
 -  Learning **Python** from the basics
 -  This is my first GitHub project
 
-## 🛠 Tech stack
+##  Tech stack
 
 | Area      | Tools            |
 |-----------|------------------|
